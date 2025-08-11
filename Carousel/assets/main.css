@@ -1,0 +1,52 @@
+.slider {
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.sliders img {
+    width: 70%;
+    height: 600px;
+    display: none;
+    object-fit: cover;
+    margin: 30px auto;
+}
+
+img.displaySlide {
+    display: block;
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+button {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    padding: 10px 15px;
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.prev {
+    left: 250px;
+}
+
+.next {
+    right: 250px;
+}
+
+@keyframes fade {
+    from {
+        opacity: .1;
+    }
+
+    ;
+
+    to {
+        opacity: 2;
+    }
+}
